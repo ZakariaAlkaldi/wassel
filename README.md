@@ -2,6 +2,10 @@
 
 A responsive, read-only delivery orders monitoring application designed to help delivery companies organize, track, and view their orders through a clean and intuitive interface.
 
+<a href="https://wassel-wheat.vercel.app" target="_blank" rel="noopener noreferrer">
+  Live Demo
+</a>
+
 Demo: https://wassel-wheat.vercel.app
 
 ---
